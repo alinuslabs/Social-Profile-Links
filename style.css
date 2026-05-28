@@ -1,0 +1,115 @@
+/* Fonts */
+@font-face {
+    font-family: "Inter";
+    src: url(./assets/fonts/Inter-VariableFont_slnt\,wght.ttf) format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+:root{
+    --green: hsl(75, 94%, 57%);
+    --white: hsl(0, 0%, 100%);
+    --grey-700: hsl(0, 0%, 20%);
+    --grey-800: hsl(0, 0%, 12%);
+    --grey-900: hsl(0, 0%, 8%);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    position: relative;
+    min-height: 100vh;
+    width: 100vw;
+    background-color: var(--grey-900);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+}
+.card{
+    height: fit-content;
+    width: min(90%, 320px);
+    padding: 2.5rem;
+    background-color: var(--grey-800);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.25rem;
+}
+.card .user-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+.card .user-details img{
+    width: 30%;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+.card .user-details #name{
+    font-weight: 400;
+    font-size: 1.3rem;
+}
+.card .user-details #location{
+    color: var(--green);
+    font-size: .75rem;
+    font-weight: 600;
+}
+.card #about{
+    font-size: .7rem;
+    color: var(--white);
+    opacity: .7;
+    font-weight: 400;
+}
+.card .links{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    gap: 15px;
+}
+.card .links #link{
+    background-color: var(--grey-700);
+    padding: 10px;
+    transition: .2s ease;
+    cursor: pointer;
+    border-radius: 5px;
+    text-align: center;
+    font-size: .7rem;
+    font-weight: 700;
+}
+.card .links #link:hover{
+    background-color: var(--green);
+    color: var(--grey-900);
+}
+
+.attribution { 
+    position: absolute;
+    bottom: 2%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.6875rem;
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+/* Responsiveness */
+@media (max-width: 480px) {
+    .card{
+        padding: 1.5rem;
+        border-radius: 8px;
+    }
+
+    .card .user-details img{
+        width: 35%;
+    }
+}

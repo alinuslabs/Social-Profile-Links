@@ -11,6 +11,7 @@
     --grey-700: hsl(0, 0%, 20%);
     --grey-800: hsl(0, 0%, 12%);
     --grey-900: hsl(0, 0%, 8%);
+    --blue: hsl(228, 45%, 44%);
 }
 *{
     padding: 0;
@@ -99,7 +100,7 @@ body {
     text-align: center; 
 }
 .attribution a { 
-    color: hsl(228, 45%, 44%); 
+    color: var(--blue); 
 }
 
 /* Responsiveness */
